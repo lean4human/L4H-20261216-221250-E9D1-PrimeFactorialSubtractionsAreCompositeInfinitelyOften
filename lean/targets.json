@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-221250-E9D1-PrimeFactorialSubtractionsAreCompositeInfinitelyOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b21199677a09d17a2f5aeadca2b8a21daf4640ab95c80e2ba2f75cac1c71bbc2",
+      "source": {
+        "revision": "3ed2327ee057c1cee70ce94497747aba8e2f3ff9",
+        "path": "README.md",
+        "sha256": "22a77747f599c10a975beaa199c1c7b3bdccc9db850d37e6492276980947fccf",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Guy, 3rd ed. (2004), A2, p. 11, the sentence about infinitely many primes, preceding the examples 101 and 211. Exact statement in Erdős Problems 1059, the question under the content anchor.",
+        "prior_credit": "Paul Erdős posed the question. Richard K. Guy reported it with the examples 101 and 211.\n保罗·埃尔德什提出此问。理查德·K·盖伊记录此问并列举 101 和 211。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many primes $p$ such that $p-k!$ is composite for every integer index $k\\ge 0$ with $1\\le k!<p$?",
+          "title": "Erdős Problem 1059 on primes with composite differences from smaller factorials",
+          "value": "The target asks whether infinitely many primes have only composite differences from smaller factorials. It fixes the factorial range and distinguishes a composite difference from the unit one."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个素数 $p$，使得对每个满足 $1\\le k!<p$ 的非负整数下标 $k$，差 $p-k!$ 都是合数？",
+          "title": "埃尔德什第 1059 题中减去较小阶乘后都得到合数的素数",
+          "value": "形式化明确了要减去的阶乘范围，以及合数与单位元 1 的区别，便于核验是否有无穷多个素数满足全部差值条件。"
+        }
+      }
+    }
+  }
 }
